@@ -1,4 +1,4 @@
-# netlify link https://tiktok-scraper-tool.netlify.app
+# netlify link / how i got the site working but yes u do need the extension which u can download as a .zip look through the read me to understand instructions on how to use the tool             https://tiktok-scraper-tool.netlify.app
 
 
 # TikTok Studio (`tiktok-scraper-tool`)
