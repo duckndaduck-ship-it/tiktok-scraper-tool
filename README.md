@@ -1,3 +1,6 @@
+# netlify link https://tiktok-scraper-tool.netlify.app
+
+
 # TikTok Studio (`tiktok-scraper-tool`)
 
 A dual-system workflow for scraping TikTok video links in Microsoft Edge, managing a shared queue on the web, and downloading videos with `yt-dlp` without re-downloading duplicates.
