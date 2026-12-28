@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sign In — TikTok Studio Scraper</title>
+  <style>
+    :root {
+      --bg: #0e0f12; --panel: #16181d; --panel-2: #1e2128;
+      --border: #2b2f3a; --text: #f3f4f6; --muted: #9ca3af; --accent: #f97316;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      background: var(--bg); color: var(--text); font-family: system-ui, sans-serif;
+    }
+    .card {
+      width: 380px; background: var(--panel); border: 1px solid var(--border);
+      border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 12px;
+    }
+    .tabs { display: flex; gap: 6px; background: var(--panel-2); padding: 3px; border-radius: 8px; }
+    .tabs button {
+      flex: 1; border: none; background: transparent; color: var(--muted);
+      padding: 7px; border-radius: 6px; cursor: pointer; font-weight: 600;
+    }
+    .tabs button.active { background: var(--accent); color: #111; }
+    input {
+      width: 100%; padding: 9px 10px; border-radius: 8px;
+      border: 1px solid var(--border); background: var(--panel-2); color: var(--text);
+    }
+    .btn {
+      width: 100%; padding: 9px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--panel-2); color: var(--text); font-weight: 600; cursor: pointer;
+    }
+    .btn.primary { background: var(--accent); color: #111; border-color: var(--accent); }
+    .msg { font-size: 12px; color: var(--muted); min-height: 16px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h3 style="margin:0;">TikTok Studio Account</h3>
+    <div class="tabs">
+      <button id="tabLogin" class="active">Log In</button>
+      <button id="tabSignup">Sign Up</button>
+    </div>
+    <input id="email" type="email" placeholder="Email (e.g. you@gmail.com)" />
+    <input id="password" type="password" placeholder="Password (6+ chars)" />
+    <button id="submitBtn" class="btn primary">Log In</button>
+    <button id="googleBtn" class="btn">Continue with Google</button>
+    <div id="msg" class="msg"></div>
+  </div>
+  <script type="module" src="auth.js"></script>
+</body>
+</html>
